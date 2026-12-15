@@ -1,0 +1,27 @@
+{
+    "project": "DL-LAB1",
+    "source_notebook": "ML_lab2.ipynb",
+    "experiments": [
+        {
+            "dataset": "Iris",
+            "task": "classification",
+            "model": "DecisionTreeClassifier"
+        },
+        {
+            "dataset": "Breast Cancer Wisconsin",
+            "task": "classification",
+            "model": "LogisticRegression"
+        },
+        {
+            "dataset": "Wine",
+            "task": "classification",
+            "model": "KNeighborsClassifier"
+        },
+        {
+            "dataset": "Diabetes",
+            "task": "regression",
+            "model": "LinearRegression"
+        }
+    ],
+    "note": "The experiments listed here were found in the supplied notebook."
+}
